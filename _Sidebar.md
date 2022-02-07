@@ -1,2 +1,4 @@
-- [Getting Started](./Home.md) 
-- [Application Commands](./ApplicationCommands.md)
+- [Getting Started](https://github.com/jan-tennert/DiscordKM/wiki) 
+- [Events](https://github.com/jan-tennert/DiscordKM/wiki/Events) 
+- [Application Commands](https://github.com/jan-tennert/DiscordKM/wiki/ApplicationCommands)
+- [Message Components](https://github.com/jan-tennert/DiscordKM/wiki/MessageComponents)
