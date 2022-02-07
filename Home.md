@@ -11,7 +11,7 @@ Click on one of these versions to install the corresponding package:
 # Getting Started
 
 ```kotlin
-fun main() {
+suspend fun main() {
     val client = buildClient("TOKEN") {
         intents = mutableSetOf( //set intents
             Intent.GUILD_MEMBERS,
