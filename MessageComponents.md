@@ -63,5 +63,5 @@ interaction.reply {
 }
 ```
 
-This will look like this:
+This will look like this: \
 ![](https://i.imgur.com/vgQdyGk.gif)
