@@ -1,1 +1,1 @@
- Sidebar
+[Getting Started](./GettingStarted.md)
