@@ -62,3 +62,6 @@ interaction.reply {
     }
 }
 ```
+
+This will look like this:
+![](https://i.imgur.com/vgQdyGk.gif)
