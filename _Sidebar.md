@@ -1,2 +1,2 @@
-[Getting Started](./Home.md)
-[Application Commands](./ApplicationCommands.md)
+- [Getting Started](./Home.md) 
+- [Application Commands](./ApplicationCommands.md)
