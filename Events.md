@@ -2,7 +2,7 @@ As you saw in [Getting Started](https://github.com/jan-tennert/DiscordKM/wiki/) 
 easily listen for an event with client.on:
 
 ```kotlin
-client.on<MessageCreateEvent> { //this = the vent
+client.on<MessageCreateEvent> { //this = the event
     if(message.author.id == client.selfUser.id) return@on //returns if the author is the bot
     message.channel.send("Received message: ${message.content}")    
 }
